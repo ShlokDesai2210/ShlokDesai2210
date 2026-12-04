@@ -1,13 +1,20 @@
 <div align="center">
 
-<img src="./assets/signature-mark.svg" width="112" alt="Neon piano and data signature mark"/>
+<table>
+<tr>
+<td width="128" align="center">
+<img src="./assets/signature-mark.svg" width="112" alt="S/D piano and data mark"/>
+</td>
+<td align="left">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=34&duration=2600&pause=1800&color=C4B5FD&center=true&vCenter=true&width=760&height=72&lines=SHLOK+DESAI;DATA+SCIENCE;LEARNING+BY+BUILDING">
-  <img alt="Shlok Desai — Data Science" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=34&duration=2600&pause=1800&color=7C3AED&center=true&vCenter=true&width=760&height=72&lines=SHLOK+DESAI;DATA+SCIENCE;LEARNING+BY+BUILDING">
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=34&duration=2600&pause=1800&color=C4B5FD&center=false&vCenter=true&width=660&height=72&lines=SHLOK+DESAI;DATA+SCIENCE;LEARNING+BY+BUILDING">
+  <img alt="Shlok Desai — Data Science" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=34&duration=2600&pause=1800&color=7C3AED&center=false&vCenter=true&width=660&height=72&lines=SHLOK+DESAI;DATA+SCIENCE;LEARNING+BY+BUILDING">
 </picture>
 
-<br/>
+</td>
+</tr>
+</table>
 
 <a href="https://github.com/shlokdesai2210">
   <img src="https://img.shields.io/badge/GitHub-18181B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
