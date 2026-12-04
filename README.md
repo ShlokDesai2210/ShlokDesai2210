@@ -1,22 +1,11 @@
-<img width="132" height="132" alt="signature-mark" src="https://github.com/user-attachments/assets/417fee29-a865-4dac-a31f-d964d0320b12" />
-<img width="160" height="160" alt="signature-mark" src="https://github.com/user-attachments/assets/312619d0-5dfe-4925-9296-9ecf1d0e1833" />
-<div align="center">
-
-<table>
-<tr>
-<td width="128" align="center">
-<img src="./assets/signature-mark.gif" width="112" alt="Animated piano and data signature mark"/>
-</td>
-<td align="left">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=34&duration=2600&pause=1800&color=C4B5FD&center=false&vCenter=true&width=660&height=72&lines=SHLOK+DESAI;DATA+SCIENCE;LEARNING+BY+BUILDING">
-  <img alt="Shlok Desai — Data Science" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=34&duration=2600&pause=1800&color=7C3AED&center=false&vCenter=true&width=660&height=72&lines=SHLOK+DESAI;DATA+SCIENCE;LEARNING+BY+BUILDING">
-</picture>
-
-</td>
-</tr>
-</table>
+<h1 align="center">SHLOK DESAI</h1>
+<p align="center">
+  <strong>Data Science Student &bull; Engineering Fundamentals</strong>
+</p>
+<p align="center">
+  <a href="https://github.com/shlokdesai2210">GitHub</a> &bull;
+  <a href="https://linkedin.com/in/">LinkedIn</a>
+</p>
 
 <a href="https://github.com/shlokdesai2210">
   <img src="https://img.shields.io/badge/GitHub-18181B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
