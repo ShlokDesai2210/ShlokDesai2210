@@ -1,81 +1,95 @@
-# Shlok Desai
+<div align="center">
 
-**Second-year college student · Data Science enthusiast · Pianist**
+<!-- Dynamic header -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=28&duration=2800&pause=1400&center=true&vCenter=true&width=760&height=70&lines=SHLOK+DESAI;DATA+SCIENCE;BUILDING+WITH+DATA+%26+CODE">
+  <img alt="Shlok Desai — Data Science" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=28&duration=2800&pause=1400&center=true&vCenter=true&width=760&height=70&lines=SHLOK+DESAI;DATA+SCIENCE;BUILDING+WITH+DATA+%26+CODE">
+</picture>
 
-I turn data into useful insight and melodies into quiet escapes.
-Currently building my fundamentals, exploring practical projects, and improving one commit at a time.
+**`STUDENT • DATA SCIENCE`**
 
-[![Profile Views](https://komarev.com/ghpvc/?username=shlokdesai2210&label=Profile+views&color=8b5cf6&style=flat-square)](https://github.com/shlokdesai2210)
-[![GitHub followers](https://img.shields.io/github/followers/shlokdesai2210?label=Follow&style=flat-square&color=8b5cf6)](https://github.com/shlokdesai2210?tab=followers)
+<br/>
 
----
+[![GitHub](https://img.shields.io/badge/GITHUB-111111?style=flat-square&logo=github&logoColor=white)](https://github.com/shlokdesai2210)
 
-## About me
+</div>
 
-- 🎓 In my second year of college
-- 📊 Exploring data science, machine learning, and analytical problem-solving
-- 🎹 Playing piano when I want to slow down and reset
-- 🏃 Running, surfing, and pickleball keep the curiosity moving offline
-- 🏋️ Focused on consistent progress: in code, at the gym, and in life
-- 🌱 Interested in learning by building real, thoughtful projects
+<br/>
 
-## What I work with
+## 01 / Field Notes
 
-**Languages & tools**
+<table>
+<tr>
+<td width="50%" valign="top">
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-
-**Growing in**
-
-`data analysis` · `machine learning` · `statistics` · `data visualization` · `clean code`
-
-## Current chapter
+### CURRENT
 
 ```text
-FOUNDATIONS  ██████████░░░░░░  Building depth
-DATA         ████████░░░░░░░░  Learning by doing
-MUSIC        █████████████░░░  Never stopped
+College / Second Year
+Data Science
 ```
 
-```mermaid
-mindmap
-  root((Shlok))
-    Data Science
-      Python
-      Statistics
-      Data Analysis
-      Machine Learning
-    Creative Practice
-      Piano
-      Music
-    Active Life
-      Running
-      Surfing
-      Pickleball
-      Gym
+</td>
+<td width="50%" valign="top">
+
+### DIRECTION
+
+```text
+Analysis → Modeling
+Experiments → Products
 ```
 
-## Beyond the keyboard
+</td>
+</tr>
+</table>
 
-| Life | Work |
-|:---|:---|
-| 🎹 Listen for patterns in music | 📈 Look for patterns in data |
-| 🏃 Run to clear my head | 🧪 Build to sharpen my understanding |
-| 🏄 Chase new experiences | 🚀 Work toward meaningful outcomes |
-| 🏓 Compete, learn, and stay curious | 🤝 Collaborate and share what I learn |
+<br/>
 
----
+## 02 / Stack
 
 <div align="center">
 
-**“Consistency turns practice into progress.”**
+![Python](https://img.shields.io/badge/Python-111111?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-111111?style=for-the-badge&logo=postgresql&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-111111?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-111111?style=for-the-badge&logo=pandas&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-111111?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Git](https://img.shields.io/badge/Git-111111?style=for-the-badge&logo=git&logoColor=white)
 
-<a href="https://github.com/shlokdesai2210">
-  <img src="https://img.shields.io/badge/View_my_GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="View my GitHub">
-</a>
+</div>
+
+<br/>
+
+## 03 / Build Log
+
+<div align="center">
+
+| STATUS | FOCUS | NEXT |
+|:---:|:---|:---|
+| `IN PROGRESS` | Data analysis & visualization | Applied ML projects |
+| `IN PROGRESS` | Python & SQL fundamentals | End-to-end data pipelines |
+| `CONTINUOUS` | Git, documentation & testing | Open-source collaboration |
+
+</div>
+
+<br/>
+
+## 04 / Beyond
+
+<div align="center">
+
+```text
+RUN   /   SURF   /   PICKLEBALL   /   GYM   /   MUSIC
+```
+
+</div>
+
+<br/>
+
+<div align="center">
+
+[![Profile Views](https://komarev.com/ghpvc/?username=shlokdesai2210&label=VISITS&color=111111&style=flat-square)](https://github.com/shlokdesai2210)
+
+**[SHLOKDESAI2210](https://github.com/shlokdesai2210)**
 
 </div>
