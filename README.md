@@ -1,95 +1,122 @@
 <div align="center">
 
-<!-- Dynamic header -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=28&duration=2800&pause=1400&center=true&vCenter=true&width=760&height=70&lines=SHLOK+DESAI;DATA+SCIENCE;BUILDING+WITH+DATA+%26+CODE">
-  <img alt="Shlok Desai — Data Science" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=28&duration=2800&pause=1400&center=true&vCenter=true&width=760&height=70&lines=SHLOK+DESAI;DATA+SCIENCE;BUILDING+WITH+DATA+%26+CODE">
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=34&duration=2600&pause=1800&color=C4B5FD&center=true&vCenter=true&width=760&height=72&lines=SHLOK+DESAI;DATA+SCIENCE;LEARNING+BY+BUILDING">
+  <img alt="Shlok Desai — Data Science" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=34&duration=2600&pause=1800&color=7C3AED&center=true&vCenter=true&width=760&height=72&lines=SHLOK+DESAI;DATA+SCIENCE;LEARNING+BY+BUILDING">
 </picture>
-
-**`STUDENT • DATA SCIENCE`**
 
 <br/>
 
-[![GitHub](https://img.shields.io/badge/GITHUB-111111?style=flat-square&logo=github&logoColor=white)](https://github.com/shlokdesai2210)
+<a href="https://github.com/shlokdesai2210">
+  <img src="https://img.shields.io/badge/GitHub-18181B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+<a href="https://www.kaggle.com/">
+  <img src="https://img.shields.io/badge/Kaggle-18181B?style=for-the-badge&logo=kaggle&logoColor=20BEFF" alt="Kaggle"/>
+</a>
 
 </div>
 
 <br/>
 
-## 01 / Field Notes
+[![GitHub WidgetBox](https://github-widgetbox.vercel.app/api/profile?username=shlokdesai2210&data=followers,repositories,stars,commits&theme=dark)](https://github.com/shlokdesai2210)
+
+## About
+
+```typescript
+const shlok = {
+  role: "Data Science Student",
+  location: "India",
+  year: "Second year",
+  interests: ["machine learning", "data analysis", "open-source"],
+  philosophy: "Understand deeply. Build clearly. Improve consistently.",
+};
+```
+
+## Current focus
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-### CURRENT
+### Analyze
 
-```text
-College / Second Year
-Data Science
-```
+- Python
+- SQL
+- Pandas
+- NumPy
 
 </td>
-<td width="50%" valign="top">
+<td width="34%" valign="top">
 
-### DIRECTION
+### Model
 
-```text
-Analysis → Modeling
-Experiments → Products
-```
+- Statistics
+- scikit-learn
+- Jupyter
+- Experimentation
+
+</td>
+<td width="33%" valign="top">
+
+### Ship
+
+- Git
+- GitHub
+- Clean notebooks
+- Project documentation
 
 </td>
 </tr>
 </table>
 
-<br/>
-
-## 02 / Stack
+## Selected stack
 
 <div align="center">
 
-![Python](https://img.shields.io/badge/Python-111111?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-111111?style=for-the-badge&logo=postgresql&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-111111?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-111111?style=for-the-badge&logo=pandas&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-111111?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![Git](https://img.shields.io/badge/Git-111111?style=for-the-badge&logo=git&logoColor=white)
+<a href="https://www.python.org/">
+  <img src="https://img.shields.io/badge/Python-18181B?style=for-the-badge&logo=python&logoColor=FFD43B" alt="Python"/>
+</a>
+<a href="https://www.postgresql.org/">
+  <img src="https://img.shields.io/badge/SQL-18181B?style=for-the-badge&logo=postgresql&logoColor=60A5FA" alt="SQL"/>
+</a>
+<a href="https://pandas.pydata.org/">
+  <img src="https://img.shields.io/badge/Pandas-18181B?style=for-the-badge&logo=pandas&logoColor=C084FC" alt="Pandas"/>
+</a>
+<a href="https://numpy.org/">
+  <img src="https://img.shields.io/badge/NumPy-18181B?style=for-the-badge&logo=numpy&logoColor=818CF8" alt="NumPy"/>
+</a>
+<a href="https://scikit-learn.org/">
+  <img src="https://img.shields.io/badge/scikit--learn-18181B?style=for-the-badge&logo=scikitlearn&logoColor=FBBF24" alt="scikit-learn"/>
+</a>
+<a href="https://jupyter.org/">
+  <img src="https://img.shields.io/badge/Jupyter-18181B?style=for-the-badge&logo=jupyter&logoColor=F97316" alt="Jupyter"/>
+</a>
+<a href="https://git-scm.com/">
+  <img src="https://img.shields.io/badge/Git-18181B?style=for-the-badge&logo=git&logoColor=F87171" alt="Git"/>
+</a>
 
 </div>
 
-<br/>
-
-## 03 / Build Log
+<details>
+<summary><h2>GitHub activity</h2></summary>
 
 <div align="center">
 
-| STATUS | FOCUS | NEXT |
-|:---:|:---|:---|
-| `IN PROGRESS` | Data analysis & visualization | Applied ML projects |
-| `IN PROGRESS` | Python & SQL fundamentals | End-to-end data pipelines |
-| `CONTINUOUS` | Git, documentation & testing | Open-source collaboration |
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=shlokdesai2210&bg_color=18181B&title_color=C4B5FD&color=A78BFA&line=8B5CF6&point=F8FAFC&hide_border=true&custom_title=Contribution+Graph">
+  <img alt="Shlok Desai contribution graph" src="https://github-readme-activity-graph.vercel.app/graph?username=shlokdesai2210&bg_color=18181B&title_color=C4B5FD&color=A78BFA&line=8B5CF6&point=F8FAFC&hide_border=true&custom_title=Contribution+Graph">
+</picture>
 
 </div>
 
-<br/>
-
-## 04 / Beyond
-
-<div align="center">
-
-```text
-RUN   /   SURF   /   PICKLEBALL   /   GYM   /   MUSIC
-```
-
-</div>
+</details>
 
 <br/>
 
 <div align="center">
 
-[![Profile Views](https://komarev.com/ghpvc/?username=shlokdesai2210&label=VISITS&color=111111&style=flat-square)](https://github.com/shlokdesai2210)
-
-**[SHLOKDESAI2210](https://github.com/shlokdesai2210)**
+<a href="https://github.com/shlokdesai2210">
+  <img src="https://komarev.com/ghpvc/?username=shlokdesai2210&label=PROFILE+VIEWS&color=7C3AED&style=flat-square" alt="Profile views"/>
+</a>
 
 </div>
