@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/piano.png" width="96" alt="Piano sticker"/>
+<img src="./assets/signature-mark.svg" width="112" alt="Neon piano and data signature mark"/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=34&duration=2600&pause=1800&color=C4B5FD&center=true&vCenter=true&width=760&height=72&lines=SHLOK+DESAI;DATA+SCIENCE;LEARNING+BY+BUILDING">
