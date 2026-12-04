@@ -3,7 +3,7 @@
 <table>
 <tr>
 <td width="128" align="center">
-<img src="./assets/signature-mark.svg" width="112" alt="S/D piano and data mark"/>
+<img src="./assets/signature-mark.gif" width="112" alt="Animated piano and data signature mark"/>
 </td>
 <td align="left">
 
