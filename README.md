@@ -1,6 +1,6 @@
 <h1 align="center">SHLOK DESAI</h1>
 <p align="center">
-  <strong>B.E. Undergrad @ LJ University &bull; Learning Full Stack Web Development</strong>
+  <strong>B.E. Student &bull; Learning Full Stack Web Development</strong>
 </p>
 <p align="center">
   <a href="https://github.com/ShlokDesai2210">GitHub</a> &bull;
@@ -24,7 +24,7 @@
 const shlok = {
   role: "B.E. Student",
   location: "Ahmedabad, India",
-  education: "2nd Year B.E. @ LJ University",
+  education: "2nd Year B.E. Student",
   currentlyLearning: ["Full Stack Web Dev", "TypeScript", "SQL"],
   philosophy: "Understand deeply. Build clearly. Improve consistently.",
 };
