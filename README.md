@@ -1,13 +1,14 @@
 <h1 align="center">SHLOK DESAI</h1>
 <p align="center">
-  <strong>Data Science Student &bull; Engineering Fundamentals</strong>
+  <strong>B.E. Undergrad @ LJ University &bull; Learning Full Stack Web Development</strong>
 </p>
 <p align="center">
-  <a href="https://github.com/shlokdesai2210">GitHub</a> &bull;
-  <a href="https://linkedin.com/in/">LinkedIn</a>
+  <a href="https://github.com/ShlokDesai2210">GitHub</a> &bull;
+  <a href="https://www.linkedin.com/in/shlokdesai2210">LinkedIn</a> &bull;
+  <a href="mailto:shlokdesai2210@gmail.com">Email</a>
 </p>
 
-<a href="https://github.com/shlokdesai2210">
+<a href="https://github.com/ShlokDesai2210">
   <img src="https://img.shields.io/badge/GitHub-18181B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
 
@@ -15,16 +16,16 @@
 
 <br/>
 
-[![GitHub WidgetBox](https://github-widgetbox.vercel.app/api/profile?username=shlokdesai2210&data=followers,repositories,stars,commits&theme=dark)](https://github.com/shlokdesai2210)
+[![GitHub WidgetBox](https://github-widgetbox.vercel.app/api/profile?username=ShlokDesai2210&data=followers,repositories,stars,commits&theme=dark)](https://github.com/ShlokDesai2210)
 
 ## About
 
 ```typescript
 const shlok = {
-  role: "Data Science Student",
-  location: "India",
-  year: "Second year",
-  interests: ["machine learning", "data analysis", "open-source"],
+  role: "B.E. Student",
+  location: "Ahmedabad, India",
+  education: "2nd Year B.E. @ LJ University",
+  currentlyLearning: ["Full Stack Web Dev", "TypeScript", "SQL"],
   philosophy: "Understand deeply. Build clearly. Improve consistently.",
 };
 ```
@@ -35,32 +36,30 @@ const shlok = {
 <tr>
 <td width="33%" valign="top">
 
-### Analyze
+### Web
 
-- Python
-- SQL
-- Pandas
-- NumPy
+- HTML5
+- CSS3
+- JavaScript
+- TypeScript
 
 </td>
 <td width="34%" valign="top">
 
-### Model
+### Core &amp; Data
 
-- Statistics
-- scikit-learn
-- Jupyter
-- Experimentation
+- Java
+- Python
+- SQL
 
 </td>
 <td width="33%" valign="top">
 
-### Ship
+### Tools
 
 - Git
 - GitHub
-- Clean notebooks
-- Project documentation
+- VS Code
 
 </td>
 </tr>
@@ -70,23 +69,26 @@ const shlok = {
 
 <div align="center">
 
+<a href="https://developer.mozilla.org/en-US/docs/Web/HTML">
+  <img src="https://img.shields.io/badge/HTML5-18181B?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML5"/>
+</a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/CSS">
+  <img src="https://img.shields.io/badge/CSS3-18181B?style=for-the-badge&logo=css3&logoColor=1572B6" alt="CSS3"/>
+</a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript">
+  <img src="https://img.shields.io/badge/JavaScript-18181B?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript"/>
+</a>
+<a href="https://www.typescriptlang.org/">
+  <img src="https://img.shields.io/badge/TypeScript-18181B?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript"/>
+</a>
+<a href="https://www.java.com/">
+  <img src="https://img.shields.io/badge/Java-18181B?style=for-the-badge&logo=openjdk&logoColor=ED8B00" alt="Java"/>
+</a>
 <a href="https://www.python.org/">
   <img src="https://img.shields.io/badge/Python-18181B?style=for-the-badge&logo=python&logoColor=FFD43B" alt="Python"/>
 </a>
 <a href="https://www.postgresql.org/">
   <img src="https://img.shields.io/badge/SQL-18181B?style=for-the-badge&logo=postgresql&logoColor=60A5FA" alt="SQL"/>
-</a>
-<a href="https://pandas.pydata.org/">
-  <img src="https://img.shields.io/badge/Pandas-18181B?style=for-the-badge&logo=pandas&logoColor=C084FC" alt="Pandas"/>
-</a>
-<a href="https://numpy.org/">
-  <img src="https://img.shields.io/badge/NumPy-18181B?style=for-the-badge&logo=numpy&logoColor=818CF8" alt="NumPy"/>
-</a>
-<a href="https://scikit-learn.org/">
-  <img src="https://img.shields.io/badge/scikit--learn-18181B?style=for-the-badge&logo=scikitlearn&logoColor=FBBF24" alt="scikit-learn"/>
-</a>
-<a href="https://jupyter.org/">
-  <img src="https://img.shields.io/badge/Jupyter-18181B?style=for-the-badge&logo=jupyter&logoColor=F97316" alt="Jupyter"/>
 </a>
 <a href="https://git-scm.com/">
   <img src="https://img.shields.io/badge/Git-18181B?style=for-the-badge&logo=git&logoColor=F87171" alt="Git"/>
@@ -100,8 +102,8 @@ const shlok = {
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=shlokdesai2210&bg_color=18181B&title_color=C4B5FD&color=A78BFA&line=8B5CF6&point=F8FAFC&hide_border=true&custom_title=Contribution+Graph">
-  <img alt="Shlok Desai contribution graph" src="https://github-readme-activity-graph.vercel.app/graph?username=shlokdesai2210&bg_color=18181B&title_color=C4B5FD&color=A78BFA&line=8B5CF6&point=F8FAFC&hide_border=true&custom_title=Contribution+Graph">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=ShlokDesai2210&bg_color=18181B&title_color=C4B5FD&color=A78BFA&line=8B5CF6&point=F8FAFC&hide_border=true&custom_title=Contribution+Graph">
+  <img alt="Shlok Desai contribution graph" src="https://github-readme-activity-graph.vercel.app/graph?username=ShlokDesai2210&bg_color=18181B&title_color=C4B5FD&color=A78BFA&line=8B5CF6&point=F8FAFC&hide_border=true&custom_title=Contribution+Graph">
 </picture>
 
 </div>
@@ -112,8 +114,8 @@ const shlok = {
 
 <div align="center">
 
-<a href="https://github.com/shlokdesai2210">
-  <img src="https://komarev.com/ghpvc/?username=shlokdesai2210&label=PROFILE+VIEWS&color=7C3AED&style=flat-square" alt="Profile views"/>
+<a href="https://github.com/ShlokDesai2210">
+  <img src="https://komarev.com/ghpvc/?username=ShlokDesai2210&label=PROFILE+VIEWS&color=7C3AED&style=flat-square" alt="Profile views"/>
 </a>
 
 </div>
