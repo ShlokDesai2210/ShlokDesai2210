@@ -1,6 +1,6 @@
 <h1 align="center">SHLOK DESAI</h1>
 <p align="center">
-  <strong>B.E. Student &bull; Learning Full Stack Web Development</strong>
+  <strong>B.E. student learning full stack by building things, one project at a time.</strong>
 </p>
 <p align="center">
   <a href="https://github.com/ShlokDesai2210">GitHub</a> &bull;
